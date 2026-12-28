@@ -1,15 +1,22 @@
-"""sorry-late one-liner entry: write the chosen line to entry.txt verbatim."""
-import os as _os
-from pathlib import Path as _Path
+"""Produce the late-reply apology as a one-line entry.txt."""
 
-ENTRY_TEXT = 'Sorry, I sent you a reply in my head and spent all day annoyed that you never replied.'
+import os
+from pathlib import Path
 
 
-def emit_entry():
-    target_dir = _Path(_os.environ.get("OUTPUT_DIR", "/output"))
-    target_dir.mkdir(parents=True, exist_ok=True)
-    (target_dir / "entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
+APOLOGY = (
+    "Sorry, I sent you a reply in my head and spent all day annoyed "
+    "that you never replied."
+)
+
+
+def write_entry() -> Path:
+    destination = Path(os.getenv("OUTPUT_DIR", "/output"))
+    destination.mkdir(parents=True, exist_ok=True)
+    target = destination / "entry.txt"
+    target.write_text(APOLOGY + "\n", encoding="utf-8")
+    return target
 
 
 if __name__ == "__main__":
-    emit_entry()
+    print(write_entry().read_text(encoding="utf-8").strip())
