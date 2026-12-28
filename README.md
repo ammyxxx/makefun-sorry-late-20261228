@@ -8,7 +8,6 @@ Bounty: [https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-lin
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-The excuse escalates from a reply composed in the sender's head to a
-full day of annoyance at the other person, landing on the
-"imaginary message" that was never sent.
+The excuse escalates from a reply sent only in the sender's head to a
+full day of annoyance that the other person never replied to it.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.
