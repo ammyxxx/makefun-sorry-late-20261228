@@ -8,5 +8,7 @@ Bounty: [https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-lin
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-Draft line: the shower reply the brain marked as sent.
+The excuse escalates from a reply composed in the sender's head to a
+full day of annoyance at the other person, landing on the
+"imaginary message" that was never sent.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.

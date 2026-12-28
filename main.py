@@ -2,7 +2,7 @@
 import os as _os
 from pathlib import Path as _Path
 
-ENTRY_TEXT = 'Sorry, I read your message in the shower, composed a perfect reply in my head, and my brain marked it as sent.'
+ENTRY_TEXT = "Sorry, I replied to you so convincingly in my head that I spent a day annoyed you hadn't answered my imaginary message."
 
 
 def emit_entry():
